@@ -1,0 +1,11 @@
+{{ $r := .r }}
+<section class="section" id="education" aria-labelledby="education-title">
+  <div class="container">
+    {{ partial "section-title.html" (dict "id" "education" "text" (T "educationTitle")) }}
+    <ul class="edu">
+      {{ range $r.education }}
+      <li><span class="edu__degree">{{ .degree }}</span><span class="edu__meta">{{ .institution }} · {{ .period }}</span></li>
+      {{ end }}
+    </ul>
+  </div>
+</section>

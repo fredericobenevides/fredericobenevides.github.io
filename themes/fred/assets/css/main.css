@@ -632,13 +632,9 @@ code,
   padding: 0;
 }
 
-.subsection {
-  margin-top: 3.5rem;
-}
-
-.subsection__title {
-  margin: 0 0 1.25rem;
-  font-size: 1.3rem;
+.tags--lg .tag {
+  font-size: 0.95rem;
+  padding: 0.3rem 0.9rem;
 }
 
 .edu {
