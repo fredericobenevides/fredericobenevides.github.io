@@ -1,0 +1,4 @@
+{{/* Umami Cloud analytics: cookieless, rendered only in production builds when a website ID is set. */}}
+{{ if and hugo.IsProduction site.Params.umami.websiteId }}
+<script defer src="{{ site.Params.umami.src | default "https://cloud.umami.is/script.js" }}" data-website-id="{{ site.Params.umami.websiteId }}" data-domains="www.fredericobenevides.com"></script>
+{{ end }}

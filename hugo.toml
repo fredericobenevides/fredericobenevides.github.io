@@ -29,6 +29,9 @@ disableKinds = ["taxonomy", "term", "RSS"]
   photo = "images/fred.jpeg"
   # Experience years in profile.go = current year - careerStartYear (computed at build time).
   careerStartYear = 2001
+  # Umami Cloud analytics. Leave websiteId empty to disable.
+  [params.umami]
+    websiteId = "aca154ae-e8aa-41e8-9f09-c4575ef45534"
 
 [languages.pt.params]
   switchLabel = "Ler em português"
