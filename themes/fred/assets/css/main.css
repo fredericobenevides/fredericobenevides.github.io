@@ -263,6 +263,13 @@ code,
 [data-theme="light"] .theme-toggle .icon-moon { display: none; }
 
 @media (max-width: 52rem) {
+  /* The two-row header would cover too much of a phone screen, so it scrolls away. */
+  .site-header {
+    position: static;
+  }
+  html {
+    scroll-padding-top: 1rem;
+  }
   .site-header__inner {
     flex-wrap: wrap;
     padding-block: 0.5rem;
@@ -292,6 +299,12 @@ code,
   align-content: center;
   padding-block: 4rem;
   position: relative;
+}
+
+@media (max-width: 52rem) {
+  .hero {
+    min-height: calc(100svh - 9.5rem);
+  }
 }
 
 .hero__prompt {
@@ -766,7 +779,17 @@ code,
 }
 
 .terminal a {
-  word-break: break-all;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 26rem) {
+  .terminal {
+    font-size: 0.8rem;
+  }
+  .terminal .window__body,
+  .window__body.terminal {
+    padding-inline: 1rem;
+  }
 }
 
 /* ---------- Generic pages (blog, 404) ---------- */
