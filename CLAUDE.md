@@ -25,7 +25,7 @@ There are no tests or linters. A clean `hugo --minify --gc` build (no WARN/ERROR
 - `content/` — `_index.md` (home) and `blog/_index.md` per language. The blog is ready but has no posts; its nav link appears only once `blog` has regular pages. New post: `hugo new blog/my-post.md` (and `my-post.pt.md` for the translation).
 - `themes/fred/` — the theme (vendored, written from scratch):
   - `layouts/baseof.html`, `home.html`, `list.html`, `single.html`, `404.html`
-  - `layouts/_partials/` — `head`, `header` (nav, language switch, theme toggle), `footer`, `section-title`, and `sections/{hero,about,experience,skills,education,certifications,contact}.html`
+  - `layouts/_partials/` — `head`, `header` (nav, language switch, theme toggle), `section-title`, and `sections/{hero,about,experience,skills,education,certifications,contact}.html`
   - `assets/css/main.css` — plain CSS with custom properties; Dracula-inspired dark palette and an Alucard-like light palette under `[data-theme]`
   - `assets/js/main.js` — theme toggle (saved in localStorage) and active-section nav highlight. The page works without JS.
 

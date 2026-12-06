@@ -703,24 +703,10 @@ code,
   word-break: break-all;
 }
 
-/* ---------- Footer ---------- */
-
-.site-footer {
-  padding-block: 2rem;
-  border-top: 1px solid var(--line);
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  color: var(--comment);
-}
-
-.site-footer p {
-  margin: 0;
-}
-
 /* ---------- Generic pages (blog, 404) ---------- */
 
 .page {
-  min-height: calc(100svh - var(--header-h) - 6rem);
+  min-height: calc(100svh - var(--header-h));
   padding-block: 4rem;
 }
 
