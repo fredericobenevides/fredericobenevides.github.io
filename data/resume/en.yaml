@@ -1,0 +1,121 @@
+# Source: ~/org/20261020184502-curriculo_enxuto.org (keep both languages in sync).
+about:
+  - "I'm a Software Engineer with over 20 years of professional experience in the IT industry. I specialize as a Java backend engineer, and my work also extends to full-stack development with React and Vue.js."
+  - "I'm deeply interested in exploring new technologies and programming languages, because each one gives me a better perspective on the others. After starting my career in Java, I expanded into Ruby, JavaScript/TypeScript, Go and Clojure."
+  - "I value teamwork and collaboration, and I'm always ready to help others reach our shared goals."
+
+# Rendered as a small code object next to the bio.
+profile:
+  location: "Brazil · remote"
+  focus: ["Java", "Spring Boot", "microservices"]
+  alsoWrites: ["Go", "TypeScript", "Clojure"]
+  learning: "Applied AI Software Engineering"
+
+jobs:
+  - client: "Embraer"
+    company: "Avenue Code"
+    role: "Tech Lead"
+    period: "May 2026 – Nov 2026"
+    summary: "Aircraft manufacturer. Led the system that organizes surplus and obsolete parts inventory."
+    highlights:
+      - "Unblocked over US$9 million in idle products by moving stalled parts through the workflow to a final decision."
+      - "Built a staged Spring Batch workflow fed by SAP reports from S3 and SQS, deciding whether each part is reused, sold or scrapped."
+      - "Added value-based approval chains, with managers signing the scrap value note through DocuSign."
+      - "Reviewed the team's code, defined conventions for each new feature and produced the releases."
+    stack: ["Spring Boot", "Spring Batch", "PostgreSQL", "AWS S3", "AWS SQS", "Kubernetes", "ArgoCD", "DocuSign"]
+
+  - client: "Comporte"
+    company: "Avenue Code"
+    role: "Tech Lead"
+    period: "Oct 2025 – May 2026"
+    summary: "Urban public transit company. Built the backend of a financial consolidation system."
+    highlights:
+      - "Defined the project structure around Domain-Driven Design, with domain, application and infrastructure layers."
+      - "Ingested receipts from several source systems and consolidated revenue into the reports the finance team reconciles."
+      - "Integrated with SAP through Apigee, authenticating with GCP ID tokens."
+    stack: ["TypeScript", "Node.js", "Express", "MongoDB", "Zod", "Cloud Run", "Apigee", "SAP"]
+
+  - client: "TIM"
+    company: "Avenue Code"
+    role: "Software Engineering Consultant"
+    period: "Jul 2025 – Oct 2025"
+    summary: "Mobile and internet operator. Owned the messaging layer between the operator and Meta's platforms."
+    highlights:
+      - "Built a REST API that received WhatsApp and Dialogflow callbacks and replied through the WhatsApp Business Platform."
+      - "Tracked conversation state in Redis to match each webhook with the user's session."
+    stack: ["Spring WebFlux", "PostgreSQL", "Redis", "Pub/Sub", "Dialogflow", "WhatsApp Business", "GCP"]
+
+  - client: "Williams Sonoma"
+    company: "Avenue Code"
+    role: "Software Engineering Consultant"
+    period: "Dec 2024 – Jul 2025"
+    summary: "Kitchenware and home furnishings retailer."
+    highlights:
+      - "Designed and integrated an application that dispatches Kafka events."
+      - "Reduced costs by replacing a paid postal-code provider with an open-source dataset."
+    stack: ["Java", "Spring Boot", "Kafka", "Cassandra", "Azure", "Kubernetes", "Jenkins"]
+
+  - client: "SquareTrade"
+    company: "Avenue Code"
+    role: "Software Engineering Consultant"
+    period: "Nov 2021 – Dec 2024"
+    summary: "Extended warranty provider covering more than 140 million customers."
+    highlights:
+      - "Migrated, maintained and improved microservices."
+      - "Integrated with a partner based in Japan."
+    stack: ["Java", "Spring Boot", "Hibernate", "PostgreSQL", "Kafka", "Spock", "WireMock", "Azure"]
+
+  - client: "eBay"
+    company: "Avenue Code"
+    role: "Software Engineering Consultant"
+    period: "Feb 2021 – Nov 2021"
+    summary: "E-commerce marketplace."
+    highlights:
+      - "Migrated a legacy project to modern Java and repackaged it as a library for a rules-detection system."
+    stack: ["Java", "Spring Boot", "Hibernate", "PostgreSQL"]
+
+  - client: "behup"
+    role: "Senior Software Engineer"
+    period: "Jul 2019 – Jun 2020"
+    summary: "Greenfield platform and a social network analytics platform."
+    highlights:
+      - "Designed the architecture and technology choices of a new platform from scratch, with Keycloak for identity."
+      - "Migrated the analytics core and added Facebook, Twitter and YouTube integrations."
+      - "Made Gephi reports interactive with sigma.js, and introduced Git to a team that used SVN."
+    stack: ["Java 8", "Spring Boot", "Vue.js", "React", "Kotlin", "OpenShift", "Ansible", "Elasticsearch"]
+
+earlier:
+  - { company: "Qintess", role: "Senior Software Engineer", period: "Oct 2020 – Feb 2021" }
+  - { company: "OneTrader", role: "Senior Software Engineer", period: "Jun 2020 – Dec 2020" }
+  - { company: "CAPES", role: "Senior Java Consultant", period: "Mar 2015 – Dec 2018" }
+  - { company: "Ministry of Education (Brazil)", role: "OEI Consultant", period: "Nov 2007 – May 2012" }
+  - { company: "Ministry of Labour and Employment (Brazil)", role: "Software Developer", period: "Oct 2006 – Nov 2007" }
+  - { company: "Ministry of Social Development (Brazil)", role: "Software Developer", period: "Aug 2006 – Jun 2007" }
+  - { company: "Universidade Estadual de Goiás", role: "Network Administrator", period: "Sep 2003 – Feb 2005" }
+  - { company: "Genétic Internet Service Provider", role: "Technical Support", period: "Apr 2003 – Sep 2003" }
+  - { company: "Anápolis City Hall", role: "Technical Assistant", period: "Jan 2001 – Mar 2003" }
+
+skills:
+  - group: "languages"
+    items: ["Java", "Kotlin", "Go", "TypeScript", "JavaScript", "Clojure", "Ruby", "Rust", "Bash"]
+  - group: "backend"
+    items: ["Spring Boot", "Spring Batch", "Spring WebFlux", "JPA/Hibernate", "Node.js", "Express", "REST APIs", "Microservices", "DDD"]
+  - group: "frontend"
+    items: ["React", "Vue.js", "Angular", "GraphQL"]
+  - group: "data"
+    items: ["PostgreSQL", "Oracle", "MongoDB", "Cassandra", "Redis", "Elasticsearch", "Kafka", "Pub/Sub"]
+  - group: "cloud"
+    items: ["AWS", "Google Cloud", "Azure", "Docker", "Kubernetes", "OpenShift", "ArgoCD", "Jenkins"]
+  - group: "testing"
+    items: ["JUnit", "Mockito", "Spock", "WireMock", "Vitest", "Jest"]
+
+education:
+  - { degree: "Postgraduate, Applied AI Software Engineering", institution: "UNIPDS", period: "Oct 2026 – present" }
+  - { degree: "Postgraduate, Go Expert", institution: "FullCycle", period: "Oct 2025 – Apr 2026" }
+  - { degree: "Postgraduate, Digital Games", institution: "Instituto de Educação Superior de Brasília", period: "2009 – 2010" }
+  - { degree: "Bachelor, Computer Science", institution: "Pontifícia Universidade Católica de Goiás", period: "2001 – 2006" }
+
+certifications:
+  issuer: "Sun Microsystems"
+  period: "2006 – 2008"
+  items: ["SCJP", "SCWCD", "SCBCD", "SCJA", "SCJD"]

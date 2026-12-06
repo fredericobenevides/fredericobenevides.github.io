@@ -1,0 +1,37 @@
+{{ $r := .r }}
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <div class="container">
+    {{ partial "section-title.html" (dict "id" "experience" "text" (T "experienceTitle")) }}
+    <p class="section__intro">{{ T "experienceIntro" }}</p>
+    <ul class="cards">
+      {{ range $r.jobs }}
+      <li class="card">
+        <h3 class="card__title">{{ .client }}</h3>
+        <p class="card__role">{{ .role }}{{ with .company }} <span class="via">· {{ T "viaCompany" (dict "Company" .) }}</span>{{ end }}</p>
+        <p class="card__period">{{ .period }}</p>
+        <p class="card__summary">{{ .summary }}</p>
+        {{ with .highlights }}
+        <ul class="card__highlights">
+          {{ range . }}<li>{{ . }}</li>{{ end }}
+        </ul>
+        {{ end }}
+        {{ with .stack }}
+        <ul class="tags" aria-label="Stack">
+          {{ range . }}<li class="tag">{{ . }}</li>{{ end }}
+        </ul>
+        {{ end }}
+      </li>
+      {{ end }}
+    </ul>
+    {{ with $r.earlier }}
+    <details class="earlier">
+      <summary>{{ T "earlierCareer" }}</summary>
+      <ul class="earlier__list">
+        {{ range . }}
+        <li><span class="earlier__period">{{ .period }}</span><span><strong>{{ .company }}</strong> · {{ .role }}</span></li>
+        {{ end }}
+      </ul>
+    </details>
+    {{ end }}
+  </div>
+</section>

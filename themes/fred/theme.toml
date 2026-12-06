@@ -1,0 +1,4 @@
+name = "fred"
+license = "MIT"
+description = "Dracula-inspired, bilingual, accessible one-page theme for fredericobenevides.com"
+min_version = "0.146.0"

@@ -1,0 +1,18 @@
+{{ define "main" }}
+<div class="page container">
+  <h1 class="page__title"><span class="tok-comment" aria-hidden="true"># </span>{{ .Title }}</h1>
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  {{ with .RegularPages }}
+  <ul class="post-list">
+    {{ range . }}
+    <li>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    </li>
+    {{ end }}
+  </ul>
+  {{ else }}
+  <p class="tok-comment mono">// {{ T "blogEmpty" }}</p>
+  {{ end }}
+</div>
+{{ end }}

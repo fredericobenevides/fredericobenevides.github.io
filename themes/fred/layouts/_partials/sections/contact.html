@@ -1,0 +1,19 @@
+{{ $email := site.Params.email }}
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    {{ partial "section-title.html" (dict "id" "contact" "text" (T "contactTitle")) }}
+    <p class="section__intro">{{ T "contactIntro" }}</p>
+    <div class="window">
+      <div class="window__bar" aria-hidden="true"><span class="window__dots"><span></span><span></span><span></span></span>~/contact</div>
+      <div class="window__body terminal">
+        <p class="terminal__cmd" aria-hidden="true">contact --list</p>
+        <ul>
+          <li><span class="terminal__key">email</span><a href="mailto:{{ $email }}">{{ $email }}</a></li>
+          <li><span class="terminal__key">linkedin</span><a href="{{ site.Params.linkedin }}" rel="me noopener" target="_blank">{{ strings.TrimPrefix "https://www." site.Params.linkedin }}<span class="visually-hidden"> {{ T "opensNewTab" }}</span></a></li>
+          <li><span class="terminal__key">github</span><a href="{{ site.Params.github }}" rel="me noopener" target="_blank">{{ strings.TrimPrefix "https://" site.Params.github }}<span class="visually-hidden"> {{ T "opensNewTab" }}</span></a></li>
+        </ul>
+        <p class="terminal__cmd" aria-hidden="true"><span class="cursor"></span></p>
+      </div>
+    </div>
+  </div>
+</section>

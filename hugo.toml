@@ -1,0 +1,36 @@
+baseURL = "https://fredericobenevides.com/"
+title = "Frederico Benevides"
+theme = "fred"
+
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+
+# Taxonomies and RSS are off until the blog has posts.
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[languages]
+  [languages.en]
+    label = "English"
+    locale = "en"
+    weight = 1
+    [languages.en.params]
+      switchLabel = "Read in English"
+  [languages.pt]
+    label = "Português"
+    locale = "pt-BR"
+    weight = 2
+
+[params]
+  description = "Senior Software Engineer focused on Java backend, with 20+ years of experience."
+  email = "frederico@fredericobenevides.com"
+  github = "https://github.com/fredericobenevides"
+  linkedin = "https://www.linkedin.com/in/fredericobenevides"
+  photo = "images/fred.jpeg"
+
+[languages.pt.params]
+  switchLabel = "Ler em português"
+  description = "Engenheiro de Software Sênior com foco em backend Java e mais de 20 anos de experiência."
+
+[markup.goldmark.renderer]
+  unsafe = false

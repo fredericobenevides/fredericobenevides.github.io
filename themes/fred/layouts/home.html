@@ -1,0 +1,8 @@
+{{ define "main" }}
+{{ $r := index hugo.Data.resume site.Language.Lang }}
+{{ partial "sections/hero.html" . }}
+{{ partial "sections/about.html" (dict "r" $r "page" .) }}
+{{ partial "sections/experience.html" (dict "r" $r "page" .) }}
+{{ partial "sections/skills.html" (dict "r" $r "page" .) }}
+{{ partial "sections/contact.html" (dict "r" $r "page" .) }}
+{{ end }}

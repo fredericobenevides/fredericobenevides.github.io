@@ -1,0 +1,30 @@
+{{ $r := .r }}
+{{ $p := $r.profile }}
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container">
+    {{ partial "section-title.html" (dict "id" "about" "text" (T "aboutTitle")) }}
+    <div class="about">
+      <div class="window">
+        <div class="window__bar" aria-hidden="true"><span class="window__dots"><span></span><span></span><span></span></span>about.md</div>
+        <div class="window__body about__bio">
+          {{ range $r.about }}<p>{{ . }}</p>{{ end }}
+        </div>
+      </div>
+      <figure class="about__photo">
+          <img src="{{ site.Params.photo | relURL }}" alt="{{ T "photoAlt" }}" width="560" height="560" loading="lazy" decoding="async">
+      </figure>
+      <div class="window about__code">
+          <div class="window__bar" aria-hidden="true"><span class="window__dots"><span></span><span></span><span></span></span>profile.ts</div>
+          <div class="window__body">
+<pre class="code"><code><span class="tok-kw">const</span> <span class="tok-fn">frederico</span> = {
+  <span class="tok-key">location</span>: <span class="tok-str">"{{ $p.location }}"</span>,
+  <span class="tok-key">focus</span>: [{{ range $i, $v := $p.focus }}{{ if $i }}, {{ end }}<span class="tok-str">"{{ $v }}"</span>{{ end }}],
+  <span class="tok-key">alsoWrites</span>: [{{ range $i, $v := $p.alsoWrites }}{{ if $i }}, {{ end }}<span class="tok-str">"{{ $v }}"</span>{{ end }}],
+  <span class="tok-key">learning</span>: <span class="tok-str">"{{ $p.learning }}"</span>,
+  <span class="tok-key">experienceYears</span>: <span class="tok-num">{{ sub now.Year 2001 }}</span>,
+};</code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
