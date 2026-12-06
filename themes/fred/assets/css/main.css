@@ -662,6 +662,9 @@ code,
 /* ---------- Skills ---------- */
 
 .skills {
+  margin: 0;
+  padding: 0;
+  list-style: none;
   display: grid;
   gap: 1.25rem;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
@@ -678,26 +681,6 @@ code,
   margin: 0 0 0.75rem;
   font-size: 1rem;
   color: var(--cyan);
-}
-
-.skills--core {
-  margin: 0 0 1.25rem;
-  padding: 0;
-  list-style: none;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-}
-
-.skills__group--core {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  border-top: 3px solid var(--green);
-}
-
-.skills__group--core h3 {
-  margin: 0;
-  font-size: 1.5rem;
-  color: var(--green);
 }
 
 .skills__group .tags {
