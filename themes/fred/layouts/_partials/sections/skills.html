@@ -14,7 +14,7 @@
     </div>
 
     <div class="subsection">
-      <h3 class="subsection__title"><span class="tok-comment" aria-hidden="true">## </span>{{ T "educationTitle" }}</h3>
+      <h3 class="subsection__title"><span class="tok-comment" aria-hidden="true">// </span>{{ T "educationTitle" }}</h3>
       <ul class="edu">
         {{ range $r.education }}
         <li><span class="edu__degree">{{ .degree }}</span><span class="edu__meta">{{ .institution }} · {{ .period }}</span></li>
@@ -24,7 +24,7 @@
 
     {{ with $r.certifications }}
     <div class="subsection">
-      <h3 class="subsection__title"><span class="tok-comment" aria-hidden="true">## </span>{{ T "certificationsTitle" }}</h3>
+      <h3 class="subsection__title"><span class="tok-comment" aria-hidden="true">// </span>{{ T "certificationsTitle" }}</h3>
       <p class="edu__meta">{{ .issuer }} · {{ .period }}</p>
       <ul class="tags">
         {{ range .items }}<li class="tag">{{ . }}</li>{{ end }}

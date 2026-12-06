@@ -2,7 +2,7 @@
 {{ $anchor := cond .IsHome "" $home }}
 <header class="site-header">
   <div class="container site-header__inner">
-    <a class="brand" href="{{ $home }}#top"><span class="tok-tag" aria-hidden="true">&lt;</span>fred<span class="tok-tag" aria-hidden="true"> /&gt;</span><span class="visually-hidden"> Frederico Benevides</span></a>
+    <a class="brand" href="{{ $home }}#top"><span class="tok-kw" aria-hidden="true">package </span><span aria-hidden="true">fred</span><span class="visually-hidden"> Frederico Benevides</span></a>
     <nav class="nav" aria-label="{{ T "mainNav" }}">
       <ul>
         <li><a href="{{ $anchor }}#about">{{ T "navAbout" }}</a></li>

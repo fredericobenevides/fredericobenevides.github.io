@@ -467,6 +467,7 @@ code,
   line-height: 1.7;
   white-space: pre-wrap;
   word-break: break-word;
+  tab-size: 4;
 }
 
 /* ---------- Experience cards ---------- */
