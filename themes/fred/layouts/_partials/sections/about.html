@@ -18,8 +18,8 @@
           <div class="window__body">
 <pre class="code"><code><span class="tok-kw">var</span> <span class="tok-fn">frederico</span> = <span class="tok-key">Profile</span>{
 	<span class="tok-key">Location</span>:   <span class="tok-str">"{{ $p.location }}"</span>,
-	<span class="tok-key">Stack</span>:      []<span class="tok-kw">string</span>{ {{- range $i, $v := $p.stack }}{{ if $i }}, {{ end }}<span class="tok-str">"{{ $v }}"</span>{{ end -}} },
-	<span class="tok-key">AlsoWrites</span>: []<span class="tok-kw">string</span>{ {{- range $i, $v := $p.alsoWrites }}{{ if $i }}, {{ end }}<span class="tok-str">"{{ $v }}"</span>{{ end -}} },
+	<span class="tok-key">Backend</span>:    []<span class="tok-kw">string</span>{ {{- range $i, $v := $p.backend }}{{ if $i }}, {{ end }}<span class="tok-str">"{{ $v }}"</span>{{ end -}} },
+	<span class="tok-key">Frontend</span>:   []<span class="tok-kw">string</span>{ {{- range $i, $v := $p.frontend }}{{ if $i }}, {{ end }}<span class="tok-str">"{{ $v }}"</span>{{ end -}} },
 	<span class="tok-key">Learning</span>:   <span class="tok-str">"{{ $p.learning }}"</span>,
 	<span class="tok-key">Experience</span>: <span class="tok-num">{{ sub now.Year 2001 }}</span>, <span class="tok-comment">// years</span>
 }</code></pre>

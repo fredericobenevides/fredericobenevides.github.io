@@ -7,9 +7,9 @@ about:
 # Rendered as a small code object next to the bio.
 profile:
   location: "Brazil · remote"
-  stack: ["Java", "Go", "Node.js/TypeScript"]
-  alsoWrites: ["Kotlin", "Clojure", "Ruby"]
-  learning: "Applied AI Software Engineering"
+  backend: ["Java", "Go", "Node.js/TypeScript"]
+  frontend: ["React", "Vue.js", "Angular"]
+  learning: "Postgraduate - Applied AI Software Engineering"
 
 jobs:
   - client: "Embraer"

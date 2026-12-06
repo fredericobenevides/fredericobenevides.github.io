@@ -6,9 +6,9 @@ about:
 
 profile:
   location: "Brasil · remoto"
-  stack: ["Java", "Go", "Node.js/TypeScript"]
-  alsoWrites: ["Kotlin", "Clojure", "Ruby"]
-  learning: "Engenharia de Software em IA Aplicada"
+  backend: ["Java", "Go", "Node.js/TypeScript"]
+  frontend: ["React", "Vue.js", "Angular"]
+  learning: "Pós-graduação - Engenharia de Software em IA Aplicada"
 
 jobs:
   - client: "Embraer"
