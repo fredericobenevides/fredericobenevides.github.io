@@ -36,3 +36,7 @@ Accessibility is a requirement. Keep: skip link, landmarks, one `h1`, `lang`/`hr
 ## Future (not done yet)
 
 Three.js, blog posts, analytics, contact form (Formspree).
+
+## Commits
+
+Do not add `Co-Authored-By: Claude` (or any Claude attribution) to commit messages. Commits are authored by Frederico only.
