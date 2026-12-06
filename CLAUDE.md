@@ -15,7 +15,7 @@ There are no tests or linters. A clean `hugo --minify --gc` build (no WARN/ERROR
 
 ## Deployment
 
-`.github/workflows/gh-pages.yml` builds on every push and PR, and on pushes to `main` publishes `public/` to the `gh-pages` branch via `peaceiris/actions-gh-pages`. Hugo is pinned with `HUGO_VERSION` there; bump it on purpose. Never edit `gh-pages` by hand.
+`.github/workflows/gh-pages.yml` builds on every push and PR. On pushes to `main` (plus a yearly cron and manual runs) it uploads `public/` as a Pages artifact and deploys it with `actions/deploy-pages`; Pages source is "GitHub Actions", so there is no `gh-pages` branch. Hugo is pinned with `HUGO_VERSION` there; bump it on purpose.
 
 ## Architecture
 
