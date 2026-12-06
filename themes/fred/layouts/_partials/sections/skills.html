@@ -2,6 +2,19 @@
 <section class="section" id="skills" aria-labelledby="skills-title">
   <div class="container">
     {{ partial "section-title.html" (dict "id" "skills" "text" (T "skillsTitle")) }}
+    {{ with $r.core }}
+    <ul class="skills skills--core">
+      {{ range . }}
+      <li class="skills__group skills__group--core">
+        <h3>{{ .name }}</h3>
+        <p class="skills__note">{{ .note }}</p>
+        <ul class="tags">
+          {{ range .items }}<li class="tag">{{ . }}</li>{{ end }}
+        </ul>
+      </li>
+      {{ end }}
+    </ul>
+    {{ end }}
     <div class="skills">
       {{ range $r.skills }}
       <div class="skills__group">

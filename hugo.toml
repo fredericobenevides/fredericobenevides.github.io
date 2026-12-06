@@ -22,7 +22,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
     weight = 2
 
 [params]
-  description = "Senior Software Engineer focused on Java backend, with 20+ years of experience."
+  description = "Senior backend Software Engineer focused on Java, Go and Node.js/TypeScript, with 20+ years of experience."
   email = "frederico@fredericobenevides.com"
   github = "https://github.com/fredericobenevides"
   linkedin = "https://www.linkedin.com/in/fredericobenevides"
@@ -30,7 +30,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
 [languages.pt.params]
   switchLabel = "Ler em português"
-  description = "Engenheiro de Software Sênior com foco em backend Java e mais de 20 anos de experiência."
+  description = "Engenheiro de Software Sênior backend com foco em Java, Go e Node.js/TypeScript e mais de 20 anos de experiência."
 
 [markup.goldmark.renderer]
   unsafe = false

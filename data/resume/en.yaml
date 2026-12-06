@@ -1,14 +1,14 @@
 # Source: ~/org/20261020184502-curriculo_enxuto.org (keep both languages in sync). Earlier career details: ~/org/20260930174625-curriculo.org.
 about:
-  - "I'm a Software Engineer with over 20 years of professional experience in the IT industry. I specialize as a Java backend engineer, and my work also extends to full-stack development with React and Vue.js."
-  - "I'm deeply interested in exploring new technologies and programming languages, because each one gives me a better perspective on the others. After starting my career in Java, I expanded into Ruby, JavaScript/TypeScript, Go and Clojure."
+  - "I'm a backend Software Engineer with over 20 years of professional experience. My focus is Java, Go and Node.js/TypeScript, and I pick the language that fits the problem rather than the other way around. I have also worked full-stack with React and Vue.js."
+  - "I'm deeply interested in exploring new technologies and programming languages, because each one gives me a better perspective on the others. I started my career in Java and expanded into Go, JavaScript/TypeScript, Ruby and Clojure."
   - "I value teamwork and collaboration, and I'm always ready to help others reach our shared goals."
 
 # Rendered as a small code object next to the bio.
 profile:
   location: "Brazil · remote"
-  focus: ["Java", "Spring Boot", "microservices"]
-  alsoWrites: ["Go", "TypeScript", "Clojure"]
+  stack: ["Java", "Go", "Node.js/TypeScript"]
+  alsoWrites: ["Kotlin", "Clojure", "Ruby"]
   learning: "Applied AI Software Engineering"
 
 jobs:
@@ -174,19 +174,28 @@ earlier:
       - "Repaired computer hardware and handled software installation across the city hall."
     stack: []
 
+core:
+  - name: "Java"
+    note: "20+ years, from Java EE to Spring Boot microservices"
+    items: ["Spring Boot", "Spring Batch", "Spring WebFlux", "JPA/Hibernate", "Kafka", "JUnit", "Mockito"]
+  - name: "Go"
+    note: "Go Expert postgraduate (FullCycle)"
+    items: ["Concurrency", "HTTP services", "OpenTelemetry", "Rate limiting", "Load testing", "CLI tools"]
+  - name: "Node.js / TypeScript"
+    note: "Backend services in production at Comporte and OneTrader"
+    items: ["Express", "Zod", "Mongoose", "GraphQL", "Vitest", "Jest", "React"]
+
 skills:
-  - group: "languages"
-    items: ["Java", "Kotlin", "Go", "TypeScript", "JavaScript", "Clojure", "Ruby", "Rust", "Bash"]
-  - group: "backend"
-    items: ["Spring Boot", "Spring Batch", "Spring WebFlux", "JPA/Hibernate", "Node.js", "Express", "REST APIs", "Microservices", "DDD"]
-  - group: "frontend"
-    items: ["React", "Vue.js", "Angular", "GraphQL"]
+  - group: "architecture"
+    items: ["REST APIs", "Microservices", "Event-driven", "DDD"]
   - group: "data"
     items: ["PostgreSQL", "Oracle", "MongoDB", "Cassandra", "Redis", "Elasticsearch", "Kafka", "Pub/Sub"]
   - group: "cloud"
     items: ["AWS", "Google Cloud", "Azure", "Docker", "Kubernetes", "OpenShift", "ArgoCD", "Jenkins"]
-  - group: "testing"
-    items: ["JUnit", "Mockito", "Spock", "WireMock", "Vitest", "Jest"]
+  - group: "frontend"
+    items: ["React", "Vue.js", "Angular"]
+  - group: "other languages"
+    items: ["Kotlin", "Clojure", "Ruby", "Rust", "Bash"]
 
 education:
   - { degree: "Postgraduate, Applied AI Software Engineering", institution: "UNIPDS", period: "Oct 2026 – present" }

@@ -680,6 +680,33 @@ code,
   color: var(--cyan);
 }
 
+.skills--core {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  list-style: none;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+}
+
+.skills__group--core {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-top: 3px solid var(--green);
+}
+
+.skills__group--core h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--green);
+}
+
+.skills__note {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--comment);
+}
+
 .skills__group .tags {
   margin: 0;
   padding: 0;
@@ -704,6 +731,20 @@ code,
 .edu__degree {
   display: block;
   font-weight: 600;
+}
+
+.edu--compact {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: 0.75rem;
+}
+
+.edu--compact li {
+  padding: 0.75rem 1rem;
+}
+
+.edu__meta.edu__meta--inline {
+  display: inline;
+  font-weight: 400;
 }
 
 .edu__meta {
