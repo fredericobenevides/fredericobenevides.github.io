@@ -27,6 +27,8 @@ disableKinds = ["taxonomy", "term", "RSS"]
   github = "https://github.com/fredericobenevides"
   linkedin = "https://www.linkedin.com/in/fredericobenevides"
   photo = "images/fred.jpeg"
+  # Experience years in profile.go = current year - careerStartYear (computed at build time).
+  careerStartYear = 2001
 
 [languages.pt.params]
   switchLabel = "Ler em português"

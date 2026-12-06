@@ -21,7 +21,7 @@
 	<span class="tok-key">Backend</span>:    []<span class="tok-kw">string</span>{ {{- range $i, $v := $p.backend }}{{ if $i }}, {{ end }}<span class="tok-str">"{{ $v }}"</span>{{ end -}} },
 	<span class="tok-key">Frontend</span>:   []<span class="tok-kw">string</span>{ {{- range $i, $v := $p.frontend }}{{ if $i }}, {{ end }}<span class="tok-str">"{{ $v }}"</span>{{ end -}} },
 	<span class="tok-key">Learning</span>:   <span class="tok-str">"{{ $p.learning }}"</span>,
-	<span class="tok-key">Experience</span>: <span class="tok-num">{{ sub now.Year 2001 }}</span>, <span class="tok-comment">// years</span>
+	<span class="tok-key">Experience</span>: <span class="tok-num">{{ sub now.Year site.Params.careerStartYear }}</span>, <span class="tok-comment">// years</span>
 }</code></pre>
         </div>
       </div>

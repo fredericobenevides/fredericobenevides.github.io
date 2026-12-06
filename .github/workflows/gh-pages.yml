@@ -5,6 +5,10 @@ on:
     branches:
       - master
   pull_request:
+  schedule:
+    # Yearly rebuild so the experience years in profile.go stay current.
+    - cron: "0 6 1 1 *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -37,7 +41,7 @@ jobs:
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4
-        if: github.ref == 'refs/heads/master' && github.event_name == 'push'
+        if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
