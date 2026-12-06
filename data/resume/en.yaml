@@ -176,20 +176,19 @@ earlier:
 
 core:
   - name: "Java"
-    note: "20+ years, from Java EE to Spring Boot microservices"
     items: ["Spring Boot", "Spring Batch", "Spring WebFlux", "JPA/Hibernate", "Kafka", "JUnit", "Mockito"]
   - name: "Go"
-    note: "Go Expert postgraduate (FullCycle)"
     items: ["Concurrency", "HTTP services", "OpenTelemetry", "Rate limiting", "Load testing", "CLI tools"]
   - name: "Node.js / TypeScript"
-    note: "Backend services in production at Comporte and OneTrader"
     items: ["Express", "Zod", "Mongoose", "GraphQL", "Vitest", "Jest", "React"]
 
 skills:
   - group: "architecture"
     items: ["REST APIs", "Microservices", "Event-driven", "DDD"]
-  - group: "data"
-    items: ["PostgreSQL", "Oracle", "MongoDB", "Cassandra", "Redis", "Elasticsearch", "Kafka", "Pub/Sub"]
+  - group: "databases"
+    items: ["PostgreSQL", "Oracle", "MongoDB", "Cassandra", "Redis", "Elasticsearch"]
+  - group: "messaging"
+    items: ["Kafka", "Google Pub/Sub", "AWS SQS"]
   - group: "cloud"
     items: ["AWS", "Google Cloud", "Azure", "Docker", "Kubernetes", "OpenShift", "ArgoCD", "Jenkins"]
   - group: "frontend"

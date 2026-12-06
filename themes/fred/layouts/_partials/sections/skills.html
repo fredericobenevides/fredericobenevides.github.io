@@ -7,7 +7,6 @@
       {{ range . }}
       <li class="skills__group skills__group--core">
         <h3>{{ .name }}</h3>
-        <p class="skills__note">{{ .note }}</p>
         <ul class="tags">
           {{ range .items }}<li class="tag">{{ . }}</li>{{ end }}
         </ul>
