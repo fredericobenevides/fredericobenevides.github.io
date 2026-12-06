@@ -632,10 +632,6 @@ code,
   padding: 0;
 }
 
-.tags--lg .tag {
-  font-size: 0.95rem;
-  padding: 0.3rem 0.9rem;
-}
 
 .edu {
   display: grid;

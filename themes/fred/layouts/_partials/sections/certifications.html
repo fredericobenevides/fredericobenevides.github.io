@@ -2,9 +2,10 @@
 <section class="section" id="certifications" aria-labelledby="certifications-title">
   <div class="container">
     {{ partial "section-title.html" (dict "id" "certifications" "text" (T "certificationsTitle")) }}
-    <p class="section__intro">{{ .issuer }} · {{ .period }}</p>
-    <ul class="tags tags--lg">
-      {{ range .items }}<li class="tag">{{ . }}</li>{{ end }}
+    <ul class="edu">
+      {{ range . }}
+      <li><span class="edu__degree">{{ .name }}</span><span class="edu__meta">{{ .issuer }} · {{ T "issued" }} {{ .issued }}</span></li>
+      {{ end }}
     </ul>
   </div>
 </section>

@@ -115,6 +115,8 @@ education:
   - { degree: "Bacharelado, Ciência da Computação", institution: "Pontifícia Universidade Católica de Goiás", period: "2001 – 2006" }
 
 certifications:
-  issuer: "Sun Microsystems"
-  period: "2006 – 2008"
-  items: ["SCJP", "SCWCD", "SCBCD", "SCJA", "SCJD"]
+  - { name: "SCJD · Sun Certified Developer for the Java 2 Platform", issuer: "Sun Microsystems", issued: "set 2008" }
+  - { name: "SCJA · Sun Certified Associate for the Java Platform, Standard Edition", issuer: "Sun Microsystems", issued: "set 2008" }
+  - { name: "SCBCD · Sun Certified Business Component Developer for the Java Platform, Enterprise Edition 5", issuer: "Sun Microsystems", issued: "out 2007" }
+  - { name: "SCWCD · Sun Certified Web Component Developer for the Java 2 Platform, Enterprise Edition 1.4", issuer: "Sun Microsystems", issued: "ago 2006" }
+  - { name: "SCJP · Sun Certified Programmer for the Java 2 Platform, Standard Edition 5.0", issuer: "Sun Microsystems", issued: "mar 2006" }
