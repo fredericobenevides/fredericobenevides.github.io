@@ -1,8 +1,8 @@
 # Source: ~/org/20261020184502-curriculo_enxuto.org (keep both languages in sync). Earlier career details: ~/org/20260930174625-curriculo.org.
 about:
-  - "I'm a backend Software Engineer with over 20 years of professional experience. My focus is Java, Go and Node.js/TypeScript, and I pick the language that fits the problem rather than the other way around. I have also worked full-stack with React and Vue.js."
-  - "I'm deeply interested in exploring new technologies and programming languages, because each one gives me a better perspective on the others. I started my career in Java and expanded into Go, JavaScript/TypeScript, Ruby and Clojure."
-  - "I value teamwork and collaboration, and I'm always ready to help others reach our shared goals."
+  - "I'm a Software Engineer with over 20 years of professional experience. I'm a backend engineer working with Java, Go and Node.js/TypeScript, and on the frontend I work with React, Vue.js and Angular."
+  - "I'm deeply interested in exploring new technologies and programming languages, because each one gives me a better perspective on the others. I began my career in software development with Java and expanded into Go, JavaScript/TypeScript, Ruby and Clojure."
+  - "I'm a professional who values teamwork and collaboration. I'm always ready to support others in achieving our shared goals."
 
 # Rendered as a small code object next to the bio.
 profile:
