@@ -585,18 +585,61 @@ code,
   padding: 0 1.5rem 1.25rem;
   list-style: none;
   display: grid;
-  gap: 0.6rem;
+  gap: 0.5rem;
 }
 
-.earlier__list li {
+.earlier__item {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+.earlier__item[open] {
+  border-color: var(--green);
+}
+
+.earlier__item summary {
   display: grid;
-  gap: 0 1rem;
-  grid-template-columns: 1fr;
+  grid-template-columns: 1.25rem 1fr;
+  gap: 0 0.5rem;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-sans);
+  list-style: none;
+}
+
+.earlier__item summary::-webkit-details-marker,
+.earlier summary::-webkit-details-marker {
+  display: none;
+}
+
+.earlier__item summary::before,
+.earlier > summary::before {
+  content: "+";
+  font-family: var(--font-mono);
+  color: var(--pink);
+}
+
+.earlier > summary {
+  list-style: none;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.earlier[open] > summary::before,
+.earlier__item[open] summary::before {
+  content: "−";
+}
+
+.earlier__item summary > span:last-child {
+  grid-column: 2;
 }
 
 @media (min-width: 44rem) {
-  .earlier__list li {
-    grid-template-columns: 12rem 1fr;
+  .earlier__item summary {
+    grid-template-columns: 1.25rem 12rem 1fr;
+  }
+  .earlier__item summary > span:last-child {
+    grid-column: 3;
   }
 }
 
@@ -604,6 +647,16 @@ code,
   font-family: var(--font-mono);
   font-size: 0.85rem;
   color: var(--comment);
+}
+
+.earlier__body {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0 1rem 1rem 2.75rem;
+}
+
+.earlier__body .tags {
+  margin: 0;
 }
 
 /* ---------- Skills ---------- */

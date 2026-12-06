@@ -28,9 +28,24 @@
       <summary>{{ T "earlierCareer" }}</summary>
       <ul class="earlier__list">
         {{ range . }}
-        <li><span class="earlier__period">{{ .period }}</span><span><strong>{{ .company }}</strong> · {{ .role }}</span></li>
+        <li>
+          <details class="earlier__item">
+            <summary><span class="earlier__period">{{ .period }}</span><span><strong>{{ .company }}</strong> · {{ .role }}</span></summary>
+            <div class="earlier__body">
+              {{ with .highlights }}
+              <ul class="card__highlights">
+                {{ range . }}<li>{{ . }}</li>{{ end }}
+              </ul>
+              {{ end }}
+              {{ with .stack }}
+              <ul class="tags" aria-label="Stack">
+                {{ range . }}<li class="tag">{{ . }}</li>{{ end }}
+              </ul>
+              {{ end }}
+            </div>
+          </details>
+        </li>
         {{ end }}
-      </ul>
     </details>
     {{ end }}
   </div>

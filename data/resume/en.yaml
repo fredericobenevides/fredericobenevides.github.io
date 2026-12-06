@@ -1,4 +1,4 @@
-# Source: ~/org/20261020184502-curriculo_enxuto.org (keep both languages in sync).
+# Source: ~/org/20261020184502-curriculo_enxuto.org (keep both languages in sync). Earlier career details: ~/org/20260930174625-curriculo.org.
 about:
   - "I'm a Software Engineer with over 20 years of professional experience in the IT industry. I specialize as a Java backend engineer, and my work also extends to full-stack development with React and Vue.js."
   - "I'm deeply interested in exploring new technologies and programming languages, because each one gives me a better perspective on the others. After starting my career in Java, I expanded into Ruby, JavaScript/TypeScript, Go and Clojure."
@@ -85,15 +85,94 @@ jobs:
     stack: ["Java 8", "Spring Boot", "Vue.js", "React", "Kotlin", "OpenShift", "Ansible", "Elasticsearch"]
 
 earlier:
-  - { company: "Qintess", role: "Senior Software Engineer", period: "Oct 2020 – Feb 2021" }
-  - { company: "OneTrader", role: "Senior Software Engineer", period: "Jun 2020 – Dec 2020" }
-  - { company: "CAPES", role: "Senior Java Consultant", period: "Mar 2015 – Dec 2018" }
-  - { company: "Ministry of Education (Brazil)", role: "OEI Consultant", period: "Nov 2007 – May 2012" }
-  - { company: "Ministry of Labour and Employment (Brazil)", role: "Software Developer", period: "Oct 2006 – Nov 2007" }
-  - { company: "Ministry of Social Development (Brazil)", role: "Software Developer", period: "Aug 2006 – Jun 2007" }
-  - { company: "Universidade Estadual de Goiás", role: "Network Administrator", period: "Sep 2003 – Feb 2005" }
-  - { company: "Genétic Internet Service Provider", role: "Technical Support", period: "Apr 2003 – Sep 2003" }
-  - { company: "Anápolis City Hall", role: "Technical Assistant", period: "Jan 2001 – Mar 2003" }
+  - company: "Qintess"
+    role: "Senior Software Engineer"
+    period: "Oct 2020 – Feb 2021"
+    highlights:
+      - "Developed a new project with Spring Boot and Angular."
+      - "Maintained a core Spring Batch system that collects and processes data."
+      - "Diagnosed a connection-pool leak between Spring Boot and HikariCP, where the pool was not being released."
+    stack: ["Spring Boot", "Spring Data", "Spring Batch", "JPA", "HikariCP", "Angular"]
+  - company: "OneTrader"
+    role: "Senior Software Engineer · part-time"
+    period: "Jun 2020 – Dec 2020"
+    highlights:
+      - "Defined the entire system architecture on Node.js."
+      - "Moved the first version from Pug templates to React calling a GraphQL API through Apollo."
+      - "Built the Jest test suite."
+      - "Maintained the Linux server with Ansible playbooks."
+    stack: ["Node.js", "TypeScript", "React", "Apollo GraphQL", "Nginx", "Docker", "Ansible"]
+  - company: "CAPES"
+    role: "Senior Java Consultant"
+    period: "Mar 2015 – Dec 2018"
+    highlights:
+      - "Built end-to-end tests with Selenium, wrapped in a DSL so steps could be reused across pages and by other maintainers."
+      - "Generated Excel reports for the scholarship system with Apache POI, behind a DSL for columns, borders and formatting."
+      - "Implemented automatic grade calculation to decide which students qualified for scholarships."
+    stack: ["Java 6", "JSF", "RichFaces", "EJB 3", "JBoss AS", "Hibernate", "Oracle", "Selenium"]
+  - company: "CAPES"
+    role: "OEI Consultant"
+    period: "May 2012 – Mar 2015"
+    highlights:
+      - "Maintained the HR system for all CAPES employees and integrated it with LDAP to create and remove users automatically."
+      - "Maintained the financial system that handled CAPES payments through Banco do Brasil and BB Americas over a proprietary protocol."
+      - "Built tooling to diagnose integration failures and produce the reports needed to contact the banks when a payment failed."
+      - "Helped integrate new payment protocols and migrate the system from PostgreSQL to Oracle."
+      - "Maintained a document-signing system based on digital signatures."
+    stack: ["Java 6", "JSF", "RichFaces", "EJB 3", "JBoss AS", "PostgreSQL", "Oracle", "LDAP"]
+  - company: "Ministry of Education (Brazil)"
+    role: "OEI Consultant"
+    period: "Nov 2007 – May 2012"
+    highlights:
+      - "Maintained and extended the core authentication and authorization system used by the ministry's applications."
+      - "Connected it to the Federal Revenue and Post Office services to pull data at signup and drive authentication decisions."
+      - "Introduced JUnit and Mockito, mocking external dependencies to make the system testable."
+      - "Became the technical reviewer for features delivered by a third-party company."
+    stack: ["Java 6", "JBoss Seam", "JSF", "EJB 3", "JAX-WS", "JUnit", "Mockito", "PostgreSQL"]
+  - company: "Ministry of Education (Brazil)"
+    role: "Senior Developer"
+    period: "Nov 2007 – May 2012"
+    highlights:
+      - "Maintained the system that authenticated users by password and digital certificate."
+      - "Turned it into a certificate authority, so only clients holding a certificate it issued could connect."
+      - "Maintained the server setup, including Apache + mod_jk in front of JBoss."
+      - "Maintained a legacy Struts system that distributed free content to students."
+    stack: ["Java 6", "JBoss Seam", "JSF", "Struts", "OpenSSL", "Apache", "PostgreSQL"]
+  - company: "Ministry of Labour and Employment (Brazil)"
+    role: "Software Developer"
+    period: "Oct 2006 – Nov 2007"
+    highlights:
+      - "Maintained a JSP + Servlets system that generated reports with iReport."
+      - "Built a new system on JBoss Seam, rendering reports and charts with RichFaces."
+    stack: ["Java", "JBoss Seam", "JSF", "RichFaces", "EJB 3", "iReport", "PostgreSQL"]
+  - company: "Ministry of Social Development (Brazil)"
+    role: "Software Developer"
+    period: "Aug 2006 – Jun 2007"
+    highlights:
+      - "Maintained and extended a Struts system generated with E-GEN, and a JSF + EJB 3 system."
+      - "Built a Swing tool that converted files into a fixed layout described by Java annotations."
+    stack: ["Java", "Struts", "E-GEN", "JSF", "EJB 3", "Swing", "PostgreSQL"]
+  - company: "Universidade Estadual de Goiás"
+    role: "Network Administrator"
+    period: "Sep 2003 – Feb 2005"
+    highlights:
+      - "Ran the network across every city where the university operated."
+      - "Deployed FreeBSD with Squid to proxy and segment student and teacher access."
+      - "Configured the mail server with SpamAssassin and ClamAV, and set up a dedicated PostgreSQL server."
+    stack: ["FreeBSD", "Squid", "SpamAssassin", "ClamAV", "PostgreSQL", "Bash"]
+  - company: "Genétic Internet Service Provider"
+    role: "Technical Support"
+    period: "Apr 2003 – Sep 2003"
+    highlights:
+      - "Supported the provider's services: e-mail accounts, customer domains, Squid and firewalls."
+      - "Wrote most of the Bash scripts used to configure servers and customer software."
+    stack: ["Linux", "Bash", "Squid"]
+  - company: "Anápolis City Hall"
+    role: "Technical Assistant"
+    period: "Jan 2001 – Mar 2003"
+    highlights:
+      - "Repaired computer hardware and handled software installation across the city hall."
+    stack: []
 
 skills:
   - group: "languages"

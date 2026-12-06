@@ -1,4 +1,4 @@
-# Source: ~/org/20261111120000-curriculo_enxuto_pt_br.org (keep both languages in sync).
+# Source: ~/org/20261111120000-curriculo_enxuto_pt_br.org (keep both languages in sync). Earlier career details: ~/org/20260930174625-curriculo.org.
 about:
   - "Sou Engenheiro de Software com mais de 20 anos de experiência profissional na indústria de TI. Sou especializado em backend Java, e meu trabalho também se estende ao desenvolvimento full-stack com React e Vue.js."
   - "Tenho grande interesse em explorar novas tecnologias e linguagens de programação, porque cada uma me dá uma perspectiva melhor sobre as outras. Depois de começar a carreira com Java, ampliei meus conhecimentos para Ruby, JavaScript/TypeScript, Go e Clojure."
@@ -84,15 +84,94 @@ jobs:
     stack: ["Java 8", "Spring Boot", "Vue.js", "React", "Kotlin", "OpenShift", "Ansible", "Elasticsearch"]
 
 earlier:
-  - { company: "Qintess", role: "Engenheiro de Software Sênior", period: "out 2020 – fev 2021" }
-  - { company: "OneTrader", role: "Engenheiro de Software Sênior", period: "jun 2020 – dez 2020" }
-  - { company: "CAPES", role: "Consultor Java Sênior", period: "mar 2015 – dez 2018" }
-  - { company: "Ministério da Educação", role: "Consultor OEI", period: "nov 2007 – mai 2012" }
-  - { company: "Ministério do Trabalho e Emprego", role: "Desenvolvedor de Software", period: "out 2006 – nov 2007" }
-  - { company: "Ministério do Desenvolvimento Social e Combate à Fome", role: "Desenvolvedor de Software", period: "ago 2006 – jun 2007" }
-  - { company: "Universidade Estadual de Goiás", role: "Administrador de Redes", period: "set 2003 – fev 2005" }
-  - { company: "Genétic Internet Service Provider", role: "Suporte Técnico", period: "abr 2003 – set 2003" }
-  - { company: "Prefeitura de Anápolis", role: "Assistente Técnico", period: "jan 2001 – mar 2003" }
+  - company: "Qintess"
+    role: "Engenheiro de Software Sênior"
+    period: "out 2020 – fev 2021"
+    highlights:
+      - "Desenvolvi um novo projeto com Spring Boot e Angular."
+      - "Mantive um sistema central em Spring Batch que coleta e processa dados."
+      - "Diagnostiquei um vazamento no pool de conexões entre Spring Boot e HikariCP, em que o pool não era liberado."
+    stack: ["Spring Boot", "Spring Data", "Spring Batch", "JPA", "HikariCP", "Angular"]
+  - company: "OneTrader"
+    role: "Engenheiro de Software Sênior · meio período"
+    period: "jun 2020 – dez 2020"
+    highlights:
+      - "Defini toda a arquitetura do sistema em Node.js."
+      - "Migrei a primeira versão, feita com templates Pug, para React consumindo uma API GraphQL via Apollo."
+      - "Criei a suíte de testes com Jest."
+      - "Mantive o servidor Linux com playbooks Ansible."
+    stack: ["Node.js", "TypeScript", "React", "Apollo GraphQL", "Nginx", "Docker", "Ansible"]
+  - company: "CAPES"
+    role: "Consultor Java Sênior"
+    period: "mar 2015 – dez 2018"
+    highlights:
+      - "Criei testes end-to-end com Selenium, encapsulados numa DSL para reaproveitar os passos entre páginas e por outros mantenedores."
+      - "Gerei relatórios Excel para o sistema de bolsas com Apache POI, por trás de uma DSL para colunas, bordas e formatação."
+      - "Implementei o cálculo automático de notas que define quais estudantes se qualificam para bolsas."
+    stack: ["Java 6", "JSF", "RichFaces", "EJB 3", "JBoss AS", "Hibernate", "Oracle", "Selenium"]
+  - company: "CAPES"
+    role: "Consultor OEI"
+    period: "mai 2012 – mar 2015"
+    highlights:
+      - "Mantive o sistema de RH de todos os servidores da CAPES e o integrei ao LDAP para criar e remover usuários automaticamente."
+      - "Mantive o sistema financeiro que processava os pagamentos da CAPES pelo Banco do Brasil e pelo BB Americas, via protocolo proprietário."
+      - "Criei ferramentas para diagnosticar falhas de integração e gerar os relatórios necessários para acionar os bancos quando um pagamento falhava."
+      - "Ajudei a integrar novos protocolos de pagamento e a migrar o sistema de PostgreSQL para Oracle."
+      - "Mantive um sistema de assinatura de documentos com assinatura digital."
+    stack: ["Java 6", "JSF", "RichFaces", "EJB 3", "JBoss AS", "PostgreSQL", "Oracle", "LDAP"]
+  - company: "Ministério da Educação"
+    role: "Consultor OEI"
+    period: "nov 2007 – mai 2012"
+    highlights:
+      - "Mantive e ampliei o sistema central de autenticação e autorização usado pelos sistemas do ministério."
+      - "Integrei o sistema à Receita Federal e aos Correios para buscar dados no cadastro e apoiar as decisões de autenticação."
+      - "Introduzi JUnit e Mockito, simulando dependências externas para tornar o sistema testável."
+      - "Fui o revisor técnico das funcionalidades entregues por uma empresa terceirizada."
+    stack: ["Java 6", "JBoss Seam", "JSF", "EJB 3", "JAX-WS", "JUnit", "Mockito", "PostgreSQL"]
+  - company: "Ministério da Educação"
+    role: "Desenvolvedor Sênior"
+    period: "nov 2007 – mai 2012"
+    highlights:
+      - "Mantive o sistema que autenticava usuários por senha e certificado digital."
+      - "Transformei o sistema em autoridade certificadora, para que só clientes com certificado emitido por ele pudessem se conectar."
+      - "Mantive a configuração dos servidores, incluindo Apache + mod_jk na frente do JBoss."
+      - "Mantive um sistema legado em Struts que distribuía conteúdo gratuito para estudantes."
+    stack: ["Java 6", "JBoss Seam", "JSF", "Struts", "OpenSSL", "Apache", "PostgreSQL"]
+  - company: "Ministério do Trabalho e Emprego"
+    role: "Desenvolvedor de Software"
+    period: "out 2006 – nov 2007"
+    highlights:
+      - "Mantive um sistema em JSP + Servlets que gerava relatórios com iReport."
+      - "Desenvolvi um novo sistema em JBoss Seam, com relatórios e gráficos em RichFaces."
+    stack: ["Java", "JBoss Seam", "JSF", "RichFaces", "EJB 3", "iReport", "PostgreSQL"]
+  - company: "Ministério do Desenvolvimento Social e Combate à Fome"
+    role: "Desenvolvedor de Software"
+    period: "ago 2006 – jun 2007"
+    highlights:
+      - "Mantive e ampliei um sistema Struts gerado com E-GEN e um sistema em JSF + EJB 3."
+      - "Criei uma ferramenta em Swing que convertia arquivos para um layout fixo descrito por anotações Java."
+    stack: ["Java", "Struts", "E-GEN", "JSF", "EJB 3", "Swing", "PostgreSQL"]
+  - company: "Universidade Estadual de Goiás"
+    role: "Administrador de Redes"
+    period: "set 2003 – fev 2005"
+    highlights:
+      - "Administrei a rede em todas as cidades onde a universidade atuava."
+      - "Implantei FreeBSD com Squid para fazer proxy e segmentar o acesso de alunos e professores."
+      - "Configurei o servidor de email com SpamAssassin e ClamAV, e montei um servidor PostgreSQL dedicado."
+    stack: ["FreeBSD", "Squid", "SpamAssassin", "ClamAV", "PostgreSQL", "Bash"]
+  - company: "Genétic Internet Service Provider"
+    role: "Suporte Técnico"
+    period: "abr 2003 – set 2003"
+    highlights:
+      - "Dei suporte aos serviços do provedor: contas de email, domínios de clientes, Squid e firewalls."
+      - "Escrevi a maior parte dos scripts Bash usados para configurar servidores e softwares de clientes."
+    stack: ["Linux", "Bash", "Squid"]
+  - company: "Prefeitura de Anápolis"
+    role: "Assistente Técnico"
+    period: "jan 2001 – mar 2003"
+    highlights:
+      - "Fiz manutenção de hardware e instalação de software em toda a prefeitura."
+    stack: []
 
 skills:
   - group: "linguagens"
