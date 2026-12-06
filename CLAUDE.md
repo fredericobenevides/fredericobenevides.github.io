@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Personal one-page site for Frederico Benevides, built with Hugo and served at https://fredericobenevides.com (custom domain set by `static/CNAME`). Bilingual: English at `/`, Brazilian Portuguese at `/pt/`.
+Personal one-page site for Frederico Benevides, built with Hugo and served at https://www.fredericobenevides.com (custom domain set by `static/CNAME`). Bilingual: English at `/`, Brazilian Portuguese at `/pt/`.
 
 ## Commands
 
